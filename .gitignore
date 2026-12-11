@@ -1,0 +1,18 @@
+# Secrets et environnement
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Données des utilisateurs (factures importées et textes extraits)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Bases locales de test
+*.db

@@ -1,0 +1,30 @@
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+python-dotenv
+
+# Base de données
+sqlalchemy
+psycopg[binary]
+
+# Lecture PDF et OCR
+pymupdf
+pdfplumber
+pytesseract
+pillow
+opencv-python
+
+# Données et IA
+pandas
+openpyxl
+scikit-learn
+ollama
+
+# Interface
+streamlit
+requests
+
+# Qualité
+pytest

@@ -1,0 +1,67 @@
+PAPETERIE DU CAPITOLE                                                                                                 FACTURE
+SARL au capital de 20 000 €
+14 rue des Fictifs
+                                                                                                                           N° : FA-2026-0412
+31000 Toulouse
+                                                                                                               Date d'émission : 25/11/2026
+Tél. 05 61 00 00 01 – contact@papeterie-capitole.example
+                                                                                                              Date de livraison : 24/11/2026
+SIRET : 812 453 678 00185 – RCS Toulouse
+                                                                                                                     Échéance : 25/12/2026
+TVA intracom. : FR45812453678
+                                                                                                    Réf. commande client : BC-SBP-2026-118
+
+
+FACTURÉ À                                                                    ADRESSE DE LIVRAISON
+Studio Brique & Pixel SAS                                                    Studio Brique & Pixel – Accueil
+8 allée des Prototypes                                                       8 allée des Prototypes, 2e étage
+31400 Toulouse                                                               31400 Toulouse
+SIRET : 903 174 282 00249
+TVA : FR33903174282
+SIREN : 903 174 282
+
+
+Catégorie de l'opération : Livraison de biens
+
+Réf.              Désignation                                              Qté       Unité        PU HT              TVA         Montant HT
+
+PAP-A4-80         Ramette papier A4 80 g/m2 – 500 feuilles                     50        u                4,90 €       20 %                 245,00 €
+
+STY-BL-50         Stylos bille bleus – boîte de 50                               6     boîte             18,50 €       20 %                 111,00 €
+
+CLA-LEV-A4        Classeur à levier A4 dos 75 mm                               40        u                3,25 €       20 %                 130,00 €
+
+AGE-2027          Agenda semainier 2027 – format 15x21                         10        u               12,90 €       20 %                 129,00 €
+
+                  Livre « Guide pratique de la gestion de bureau
+LIV-FACT                                                                         3       u               29,00 €       5,5 %                 87,00 €
+                  »
+
+PORT              Frais de livraison                                             1     forfait           15,00 €       20 %                  15,00 €
+
+
+
+ Taux TVA                      Base HT            Montant TVA                                     Total HT                                   717,00 €
+ 5,5 %                          87,00 €                   4,79 €                                  Total TVA                                  130,79 €
+ 20 %                          630,00 €                126,00 €                                   Total TTC                                  847,79 €
+
+                                                                                                  Acompte versé                                 0,00 €
+
+                                                                                                  NET À PAYER                              847,79 €
+
+
+Conditions de paiement
+Paiement à 30 jours date de facture, soit le 25/12/2026, par virement bancaire. Pas d'escompte pour paiement anticipé.
+IBAN : FR76 3000 4000 0000 0000 0000 000 – BIC : TESTFRPPXXX (coordonnées fictives de test)
+
+En cas de retard de paiement, des pénalités seront exigibles au taux de 3 fois le taux d'intérêt légal en vigueur (art. L441-10 du Code de commerce),
+ainsi qu'une indemnité forfaitaire pour frais de recouvrement de 40 € (art. D441-5 du Code de commerce).
+
+
+
+
+  Papeterie du Capitole – SARL au capital de 20 000 € – SIREN 812 453 678 – RCS Toulouse – N° TVA intracommunautaire FR45812453678 – Code APE 4762Z
+                                           Document fictif généré pour tests – entreprises et coordonnées imaginaires.
+
+                                                                                                                                                 Page 1
+

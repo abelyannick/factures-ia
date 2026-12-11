@@ -1,0 +1,57 @@
+  Papeterie du Capitole – SARL
+  14 rue des Fictifs, 31000 Toulouse
+  SIRET 812 453 678 00185 · TVA FR45812453678
+
+
+
+
+  AVOIR
+  Facture rectificative
+
+  N° d'avoir               AV-2026-0031                               Client       Studio Brique & Pixel SAS
+
+  Date d'émission          02/12/2026                                              8 allée des Prototypes, 31400 Toulouse
+
+  Facture d'origine        FA-2026-0412 du 25/11/2026                              SIRET 903 174 282 00249
+
+  Motif                    Retour marchandise (non conforme)                       TVA FR33903174282
+
+
+  Catégorie de l'opération : Livraison de biens
+
+
+  Désignation                                                                       Qté           PU HT          TVA            Montant HT
+
+  PAP-A4-80
+  Retour : ramette papier A4 80 g/m2 (emballage                                    10 u            4,90 €        20 %                -49,00 €
+  endommagé)
+
+  STY-BL-50
+  Retour : stylos bille bleus – boîte de 50 (erreur de                           2 boîte         18,50 €         20 %                -37,00 €
+  couleur)
+
+  GESTE
+                                                                                1 forfait        15,00 €         20 %                -15,00 €
+  Geste commercial – remise sur livraison
+
+
+                                                                               Total HT                                         -101,00 €
+                                                                               TVA 20 %                                           -20,20 €
+
+                                                                               TOTAL AVOIR TTC                                -121,20 €
+
+
+  Le montant de 121,20 € TTC sera déduit de votre règlement de la facture FA-2026-0412. Nouveau montant restant dû
+  sur cette facture : 726,59 € TTC.
+
+  Cet avoir annule et remplace partiellement la facture d'origine citée ci-dessus. Il ne donne pas lieu à remboursement
+  en espèces.
+
+
+
+
+Papeterie du Capitole – SARL au capital de 20 000 € – SIREN 812 453 678 – RCS Toulouse – N° TVA intracommunautaire FR45812453678 – Code APE 4762Z
+                                         Document fictif généré pour tests – entreprises et coordonnées imaginaires.
+
+                                                                                                                                              Page 1
+

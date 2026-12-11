@@ -1,0 +1,59 @@
+compte;sens;mots_cles
+601;achat;matiere premiere|matieres premieres
+6022;achat;fournitures consommables|consommables
+6026;achat;emballage|emballages|cartons d emballage
+604;achat;sous traitance d etudes|etude technique|etudes techniques
+6061;achat;electricite|energie|gaz naturel|fourniture d eau|consommation d eau|kwh|fioul|carburant|gazole|essence|sans plomb
+6063;achat;petit equipement|petit materiel|outillage a main|fournitures d entretien|produits d entretien
+6064;achat;fournitures de bureau|fournitures administratives|papier|ramette|ramettes|stylo|stylos|classeur|classeurs|enveloppe|enveloppes|cartouche|toner|agenda|papeterie
+607;achat;marchandise|marchandises|achat pour revente|articles destines a la revente
+611;achat;sous traitance|sous traitant
+6122;achat;credit bail|leasing|loyer de credit bail
+6132;achat;loyer|loyers|bail commercial|location de bureaux|location de local|location immobiliere
+6135;achat;location de materiel|location materiel|location vehicule|location de vehicule|location longue duree|lld|hebergement|serveur vps|vps|cloud|serveur dedie|nom de domaine
+614;achat;charges locatives|charges de copropriete|syndic
+6152;achat;travaux d entretien des locaux|reparation des locaux|plomberie|peinture des locaux
+6155;achat;reparation|entretien du vehicule|revision vehicule|depannage
+6156;achat;maintenance|infogerance|contrat d entretien|support technique|intervention technicien|intervention sur site|assistance informatique
+616;achat;assurance|prime d assurance|cotisation d assurance|multirisque|responsabilite civile
+6181;achat;abonnement presse|journal|magazine|documentation generale
+6183;achat;documentation technique|ouvrage technique|livre|livres
+6185;achat;seminaire|colloque|conference|salon professionnel
+6211;achat;interim|interimaire|mission d interim
+6222;achat;commission sur ventes|commissions sur ventes|apporteur d affaires
+6225;achat;affacturage|factor
+6226;achat;honoraires|expert comptable|expertise comptable|avocat|commissaire aux comptes|conseil juridique|audit
+6227;achat;frais d acte|frais d actes|huissier|commissaire de justice|greffe|contentieux
+6231;achat;annonce|insertion publicitaire|annonces legales|annonce legale
+6233;achat;foire|exposition|stand
+6234;achat;cadeau client|cadeaux clients|cadeaux a la clientele
+6236;achat;catalogue|catalogues|imprimes|flyers|cartes de visite|impression
+6238;achat;don|dons|pourboire|mecenat
+623;achat;publicite|campagne publicitaire|google ads|marketing|communication|reseaux sociaux
+6241;achat;transport sur achats|frais de port|port et emballage|livraison|frais de livraison|transporteur|messagerie express
+6251;achat;deplacement|deplacements|billet de train|billet d avion|train|avion|taxi|peage|parking|indemnites kilometriques|frais de deplacement
+6256;achat;hotel|hebergement hotelier|nuitee|mission
+6257;achat;restaurant|repas|reception|traiteur
+626;achat;telephone|telephonie|mobile|forfait mobile|internet|box|fibre|affranchissement|timbres|la poste|frais postaux|telecommunications
+627;achat;frais bancaires|commission bancaire|agios|frais de tenue de compte|cotisation carte|terminal de paiement
+6281;achat;cotisation professionnelle|cotisation syndicale|adhesion
+6284;achat;recrutement|cabinet de recrutement|annonce d emploi
+6511;achat;licence|licences|logiciel|logiciels|abonnement logiciel|saas|antivirus|suite bureautique
+6516;achat;droits d auteur|droits de reproduction|sacem
+609;achat;remise|remises|rabais|ristourne|ristournes|geste commercial
+205;achat;licence perpetuelle|logiciel acquis|achat de logiciel
+2154;achat;machine industrielle|machine outil|materiel industriel|equipement de production
+2182;achat;vehicule neuf|achat de vehicule|voiture|camion|utilitaire|scooter
+2183;achat;ordinateur|ordinateurs|pc portable|laptop|macbook|serveur physique|imprimante|photocopieur|ecran|moniteur|switch|routeur|tablette|smartphone|telephone portable
+2184;achat;mobilier|bureau assis debout|bureau assis|fauteuil|chaise|chaises|caisson|armoire|table de reunion|etagere
+2181;achat;agencement|amenagement des locaux|installation generale
+701;vente;produits finis|produit fini
+704;vente;travaux|chantier|pose|installation
+705;vente;etude|etudes|audit|diagnostic
+706;vente;prestation de services|prestation|prestations|maintenance|infogerance|hebergement|intervention|forfait|conseil|formation|abonnement|developpement|assistance|support
+707;vente;marchandise|marchandises|ramette|papier|stylo|classeur|agenda|article|articles|produit|produits|materiel fourni|vente de materiel
+7082;vente;commission|commissions|courtage
+7083;vente;location|locations|loyer
+7084;vente;mise a disposition de personnel
+7085;vente;frais de port|frais de livraison|livraison|transport|port|frais de deplacement|deplacement
+709;vente;remise|remises|rabais|ristourne|ristournes|geste commercial
